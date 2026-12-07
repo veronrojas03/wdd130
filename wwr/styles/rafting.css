@@ -94,3 +94,109 @@ h1 {
     height: auto;
     margin-left: var(--spacing-sm);
 }
+
+header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 1rem;
+    padding: var(--spacing-sm) var(--spacing-md);
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+header img {
+    display: block;
+    width: 110px;
+    height: auto;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: bold;
+    padding: 0.25rem 0.5rem;
+}
+
+.history h2 {
+    text-align: center;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: 1fr 220px 1fr;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.history-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.adventure-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+}
+
+.adventure-gallery figure {
+    padding: 0;
+}
+
+.adventure-gallery img {
+    display: block;
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.adventure-gallery figcaption {
+    margin-top: 0.25rem;
+    font-size: 0.9rem;
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.adventures h2 {
+    text-align: center;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md);
+}
+
+footer p {
+    margin: 0;
+    padding: 0;
+}
+
+.socialmedia {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin: 0;
+    padding: 0;
+}
+
+.socialmedia a {
+    display: inline-flex;
+    text-decoration: none;
+}
+
+.socialmedia img {
+    display: block;
+    width: 24px;
+    height: auto;
+}
