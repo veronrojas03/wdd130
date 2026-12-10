@@ -22,51 +22,52 @@
     </header>
     <main>
         <section class="company-info">
-            <h1>Contact Paddle & Roar Company o Contact Us</h1>
+            <h1>Paddle &amp; Roar Company</h1>
             <p>Chaco street, Caacupe Ward, Pichanal, Salta Argentina</p>
             <p>+54 387 000 0000</p>
             <p>info@paddleandroar.com</p>
         </section>
-        <div class="map">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2224.20501241388!2d-64.2275638704627!3d-23.327704197238962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2scl!4v1796936703814!5m2!1ses-419!2scl" width="500" height="340" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="contact-grid">
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2224.20501241388!2d-64.2275638704627!3d-23.327704197238962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2scl!4v1796936703814!5m2!1ses-419!2scl" width="500" height="340" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <label for="username">Name</label>
+                <input type="text" id="username" name="username" placeholder="Pablo Verón" required>
+
+                <label for="useremail">Email</label>
+                <input type="email" id="useremail" name="useremail" placeholder="pablo@gmail.com" required>
+
+                <fieldset>
+                    <legend>Message Purpose</legend>
+
+                    <label for="general-inquiry">
+                        <input type="radio" id="general-inquiry" name="purpose" value="general-inquiry" checked>
+                        General Inquiry
+                    </label>
+
+                    <label for="reservation-question">
+                        <input type="radio" id="reservation-question" name="purpose" value="reservation-question">
+                        Reservation Question
+                    </label>
+
+                    <label for="website-suggestion">
+                        <input type="radio" id="website-suggestion" name="purpose" value="website-suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+
+                <label for="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
         </div>
-        <form class="contact-form" action="#" method="post">
-            <label for="username">Name</label>
-            <input type="text" id="username" name="username" placeholder="placeholder" required>
-
-            <label for="useremail">Email</label>
-            <input type="email" id="useremail" name="useremail" placeholder="placeholder" required>
-
-            <fieldset>
-                <legend>Message Purpose</legend>
-
-                <label for="general-inquiry">
-                    <input type="radio" id="general-inquiry" name="purpose" value="general-inquiry" checked>
-                    General Inquiry
-                </label>
-
-                <label for="reservation-question">
-                    <input type="radio" id="reservation-question" name="purpose" value="reservation-question">
-                    Reservation Question
-                </label>
-
-                <label for="website-suggestion">
-                    <input type="radio" id="website-suggestion" name="purpose" value="website-suggestion">
-                    Website Suggestion
-                </label>
-            </fieldset>
-
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
-
-            <label for="newsletter">
-                <input type="checkbox" id="newsletter" name="newsletter">
-                Please subscribe me to the monthly newsletter
-            </label>
-
-            <button type="submit">Get in Touch!</button>
-        </form>
-
         <section class="team">
             <h2>We Are Here to Serve You</h2>
             <div class="team-grid">
@@ -86,7 +87,7 @@
         </section>
     </main>
     <footer>
-        <p>&copy;2026 Paddle & Roar Company- Pablo Elias Verón Rojas</p>
+        <p>&copy;2026 Paddle & Roar Company - Pablo Elias Verón Rojas</p>
         <nav class="socialmedia">
             <a href="https://facebook.com" target="_blank" rel="noopener">
                 <img src="images/facebook-icon.png" alt="Facebook" width="25">

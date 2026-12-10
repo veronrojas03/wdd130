@@ -196,3 +196,149 @@ footer p {
     width: 24px;
     height: auto;
 }
+
+.company-info {
+    text-align: center;
+    margin: var(--spacing-md) auto;
+}
+
+.company-info h1 {
+    position: static;
+    width: auto;
+    padding: 0;
+    opacity: 1;
+    background-color: transparent;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: var(--spacing-sm);
+}
+
+.company-info p {
+    margin: 0.25rem 0;
+    padding: 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+    align-items: start;
+    margin: var(--spacing-md) auto;
+    padding: 0 var(--spacing-md);
+}
+
+.map iframe {
+    width: 100%;
+    height: 360px;
+    border: 2px solid var(--primary-color);
+    border-radius: 0.4rem;
+}
+
+.contact-form {
+    display: grid;
+    gap: var(--spacing-sm);
+    background-color: var(--accent2-color);
+    padding: var(--spacing-md);
+    border: 1px solid var(--primary-color);
+    border-radius: 0.5rem;
+}
+
+.contact-form fieldset {
+    display: grid;
+    gap: 0.4rem;
+    margin: var(--spacing-sm) 0;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid var(--primary-color);
+    border-radius: 0.4rem;
+}
+
+.contact-form legend {
+    padding: 0 var(--spacing-sm);
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.contact-form label,
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+    font-family: var(--body-font);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 0.25rem;
+    background-color: #ffffff;
+    color: var(--primary-color);
+}
+
+.contact-form fieldset label {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    cursor: pointer;
+}
+
+.contact-form input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    vertical-align: bottom;
+    justify-self: center;
+    cursor: pointer;
+}
+
+.contact-form button[type="submit"] {
+    justify-self: center;
+    margin-top: var(--spacing-sm);
+    padding: 0.75rem 1.5rem;
+    font-size: 1.05rem;
+    font-weight: bold;
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+.contact-form button[type="submit"]:hover,
+.contact-form button[type="submit"]:focus-visible {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.team {
+    margin: var(--spacing-md) auto;
+    text-align: center;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+.team-grid figure {
+    padding: 0;
+}
+
+.team-grid img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    margin: 0 auto;
+    object-fit: cover;
+    border-radius: 0.4rem;
+}
+
+.team-grid figcaption {
+    margin-top: var(--spacing-sm);
+    font-weight: bold;
+    color: var(--primary-color);
+}
